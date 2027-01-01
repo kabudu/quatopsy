@@ -36,7 +36,7 @@ The approved description is:
 
 Approved topics are `attitude-control`, `gnc`, `quaternion`, `robotics`, `rust`, `simulation`, `spacecraft`, `trajectory-optimization`, and `visualization`.
 
-The canonical project site is `https://kabudu.github.io/quatopsy/`. It is a static presentation surface and does not provide hosted analysis. M12 records the owner's authorisation for public visibility, hosted CI, and crates.io release operations.
+The canonical project site is `https://quatopsy.deliberium.ai/`. It is a static presentation surface and does not provide hosted analysis. M12 records the owner's authorisation for public visibility, hosted CI, and crates.io release operations.
 
 The description and nine topics were applied and read back from GitHub on 2026-08-27. Public visibility, hosted CI, and Cargo releases were subsequently authorised and executed under M12. The M13 site was deployed from reviewed `master` by Pages run `33287788648`; its live metadata and HTTPS response were verified before the canonical homepage URL was applied and read back from GitHub.
 

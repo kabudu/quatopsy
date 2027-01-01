@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kabudu.github.io/quatopsy/">Website</a> |
+  <a href="https://quatopsy.deliberium.ai/">Website</a> |
   <a href="#quick-start">Quick start</a> |
   <a href="#what-quatopsy-finds">Capabilities</a> |
   <a href="#how-it-fits-together">Architecture</a> |
