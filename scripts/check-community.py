@@ -66,7 +66,7 @@ readme = README.read_text(encoding="utf-8")
 required_readme = [
     "assets/brand/source/quatopsy-lockup-light.svg#gh-light-mode-only",
     "assets/brand/source/quatopsy-lockup-horizontal.svg#gh-dark-mode-only",
-    "https://kabudu.github.io/quatopsy/",
+    "https://quatopsy.deliberium.ai/",
     "See where rotations go wrong.",
     "## Quick start",
     "## What Quatopsy finds",
@@ -116,7 +116,7 @@ if settings.get("hosted_ci") != "enabled":
     fail("repository settings must require hosted CI")
 if settings.get("release_registry") != "crates.io":
     fail("repository settings must bind Cargo releases to crates.io")
-if settings.get("homepage") != "https://kabudu.github.io/quatopsy/":
+if settings.get("homepage") != "https://quatopsy.deliberium.ai/":
     fail("repository settings must bind the canonical GitHub Pages homepage")
 
 for architecture in [ARCHITECTURE, ARCHITECTURE_NARROW]:

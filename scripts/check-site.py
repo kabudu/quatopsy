@@ -113,7 +113,7 @@ if not parser.headings or any(next_level > level + 1 for level, next_level in zi
     errors.append("heading order skips a level")
 if len(parser.ids) != len(set(parser.ids)):
     errors.append("duplicate element id")
-if parser.canonicals != ["https://kabudu.github.io/quatopsy/"]:
+if parser.canonicals != ["https://quatopsy.deliberium.ai/"]:
     errors.append("canonical URL is missing or incorrect")
 title = "".join(parser.title_text).strip()
 if not 20 <= len(title) <= 60:
